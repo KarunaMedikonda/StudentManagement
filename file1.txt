@@ -1,1 +1,3 @@
 Hello this is my first day of git class
+after reset i will come to stating point where i start
+
